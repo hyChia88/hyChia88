@@ -1,7 +1,7 @@
 # 👋 Hi, I’m @hyChia88
-**Computational Designer | Software Engineer | Maker**  
-*M.S. in Computational Design @ Carnegie Mellon University*  
-*Architectural Background | Technical Expertise | Creative Problem-Solving*  
+**Computational Designer | AI/ML Engineer | Maker**  
+*Research Platform Engineer @ Higharc, M.S. in Computational Design @ Carnegie Mellon University, B.Arch @ Tsinghua University*  
+
 **SEE:** 🔍 <a href="https://hychia88.github.io/"> Portfolio page ↗ </a>  
 
 Others:
